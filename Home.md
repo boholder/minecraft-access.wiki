@@ -10,19 +10,30 @@ If you know where this tutorial could be improved, please let us know in Discord
 > They do not provide help with the installation, but they can give you a little more insight into things that are relevant.
 > If you don't want to read them, skip and move on, you won't miss anything important.
 
-## Index
+[//]: # (## Index)
 
-1. [Purchase the Game and Download the Launcher](#purchase-the-game-and-download-the-launcher)
-    1. [Purchase the Game](#purchase-the-game)
-    2. [Download the Launcher](#download-the-launcher)
-2. [Choose and Install the Mod Loader](#choose-and-install-the-mod-loader)
-    1. [Install the Fabric](#install-the-fabric-loader)
-    2. [Install the Forge](#install-the-forge-loader)
-3. [Install Mods](#install-mods)
-4. [Additional Installation for Windows](#additional-installation-for-windows)
-5. [Start the Game](#start-the-game)
-6. [Upgrade the Game and Mods](#upgrade-the-game-and-mods)
-7. [Some Helpful Links](#some-helpful-links)
+[//]: # ()
+[//]: # (1. [Purchase the Game and Download the Launcher]&#40;#purchase-the-game-and-download-the-launcher&#41;)
+
+[//]: # (    1. [Purchase the Game]&#40;#purchase-the-game&#41;)
+
+[//]: # (    2. [Download the Launcher]&#40;#download-the-launcher&#41;)
+
+[//]: # (2. [Choose and Install the Mod Loader]&#40;#choose-and-install-the-mod-loader&#41;)
+
+[//]: # (    1. [Install the Fabric]&#40;#install-the-fabric-loader&#41;)
+
+[//]: # (    2. [Install the Forge]&#40;#install-the-forge-loader&#41;)
+
+[//]: # (3. [Install Mods]&#40;#install-mods&#41;)
+
+[//]: # (4. [Additional Installation for Windows]&#40;#additional-installation-for-windows&#41;)
+
+[//]: # (5. [Start the Game]&#40;#start-the-game&#41;)
+
+[//]: # (6. [Upgrade the Game and Mods]&#40;#upgrade-the-game-and-mods&#41;)
+
+[//]: # (7. [Some Helpful Links]&#40;#some-helpful-links&#41;)
 
 ## Purchase the Game and Download the Launcher
 
