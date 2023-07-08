@@ -3,7 +3,7 @@
 This tutorial tries to guide you step by step on how to set the whole thing up.
 This tutorial is for Windows system, currently there is no corresponding tutorial for Linux, and this mod hasn't ready for macOS yet.
 
-If you want to chat with other mod users or developers, please join [our Discord server](https://discord.gg/yQjjsDqWQX).
+If you want to chat with other this mod's users and developers, please join [our Discord server](https://discord.gg/yQjjsDqWQX).
 If you know where this tutorial could be improved, please let us know in Discord as well.
 
 > The paragraphs in the block quotes are additional nonsense.
@@ -40,7 +40,7 @@ If you know where this tutorial could be improved, please let us know in Discord
 
 ### Purchase the Game
 
-Before you purchase the game, make sure you have a computer with a 64-bit processor, Minecraft no longer supports 32-bit computers.
+Before you purchase the game, make sure you have a computer with a 64-bit processor, [Minecraft no longer supports 32-bit computers around 2022](https://www.minecraftforum.net/forums/minecraft-java-edition/recent-updates-and-snapshots/3140967-the-end-of-minecraft-32-bit).
 Below are system requirements from [the official website](https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc):
 
 1. Minimum:
@@ -57,7 +57,7 @@ Below are system requirements from [the official website](https://www.minecraft.
    * Processor: Intel Core i5-4690 3.5 GHz | AMD A10-7800 APU 3.5 GHz | Apple M1 or equivalent
    * Graphics: NVIDIA GeForce 700 series or AMD Radeon Rx 200 series (excluding integrated chipsets) with OpenGL 4.45
 
-> To be honest, you can play the Minecraft without buying it, the game itself is easy to be got, given the long and proven community building.
+> To be honest, you can play the Minecraft without buying it, the game itself is easy-to-get, given the long and proven community building.
 > The money we spend, in my option, is mainly used to buy a verified account, then you can join multiplayer servers with the official authentication turned on.
 > And yeah, most servers have this authentication turned on.
 >
@@ -65,17 +65,17 @@ Below are system requirements from [the official website](https://www.minecraft.
 > and for your and your computer's safety we don't recommend playing pirated games, so lets not discuss this further.
 
 There are two editions of Minecraft: Java Edition and Bedrock Edition.
-This Mod is only available for the Java Edition of Minecraft.
+This Mod is only available for the Java Edition.
 Don't worry about buying the wrong one, the two editions are sold in a bundle.
 
 > While we need not concern ourselves with the Bedrock Edition, I would like you to know the differences between the two editions:
 >
-> At one time the Minecraft only had one edition, the Java Edition. Since Microsoft acquired Mojang Studios, the studio has launched a new Bedrock Edition.
+> At one time the Minecraft only had one edition, the Java Edition. Since Microsoft acquired Mojang Studios, they have launched a new Bedrock Edition.
 > The Java Edition is available for PC (Windows, Mac and Linux), while new Bedrock Edition is available for smartphones, game consoles, etc.
 > Microsoft makes the Bedrock Edition playable on Windows as well, and named it as `Minecraft for Windows` which increase the confusion.
 >
-> Please also note that the Bedrock Edition in the next purchase link only contains the version that runs on Windows,
-> the Bedrock Edition on other platforms, such as on smartphones, need to be purchased separately in the mobile app store.
+> Please also note that the Bedrock Edition in the next purchase link only contains the version that runs on Windows.
+> The Bedrock Edition on other platforms, such as on smartphones, need to be purchased separately in the mobile application store.
 >
 > Time to back to the purchase.
 
@@ -83,10 +83,10 @@ There are currently two purchasable versions of Minecraft, [the Deluxe Collectio
 I can't stop you from buying the Deluxe Collection, but I want to remind you that things that the Deluxe Collection has more than the bare game are just virtual currency and items only in the Bedrock Edition, that we can't use and don't care.
 By the way, if you've got a redeem code of this game, [here is the redeem page](https://www.minecraft.net/en-us/redeem).
 
-The links will jump to the page of the corresponding language, and there is a `CHECKOUT` button.
-Click it then the website will be redirected, then it require you to sign in before the purchase with a... Microsoft account, well, makes sense.
-Your purchase will be tied to a Microsoft account.
-Keep going after you have logged in, I don't know how to describe the purchase page, fill in the purchase information and click on confirm.
+The links will jump to the pages that correspond to the language of your browser, and there is a `CHECKOUT` button.
+Click it, the website will be redirected, then it require you to sign in before the purchase with a... Microsoft account, well, makes sense.
+Your purchase will be tied to a Microsoft account, when you log into the launcher, you also need to log into this account.
+Keep going after you have logged in, I don't know how to describe the purchase page, fill in the purchase information and click on confirm, that's all.
 
 ### Download the Launcher
 
@@ -95,17 +95,18 @@ Keep going after you have logged in, I don't know how to describe the purchase p
 > There are many kinds of launchers, anyone can write their own launcher to provide customized Minecraft game experience.
 > The launcher we will download is provided by Microsoft, let's call it the official launcher.
 
-At the end of the purchase process there will be a `Download Game` button or so to download the launcher.
-If you've missed it, [here is the download page](https://www.minecraft.net/download).
-The launcher is a normal executable file, run it and wait for the download of game to finish.
+At the end of the purchase process there will be a `Download Game` button to download the launcher.
+If you've missed it, [here is the launcher download page](https://www.minecraft.net/download).
+The launcher is a normal executable file, run it and wait for the finish.
 If the installation is successful, you will now have a new application called `Minecraft Launcher`.
 
 I'm not sure if the next steps require starting the launcher once first to get it to initialize something.
-So try starting it. The first time you launch it requires you to sign in with your Microsoft account.
+So try starting it, there is no need to start the game, just start the launcher.
+At the first time you start it requires you to sign in with your Microsoft account.
 
 ## Choose and Install the Mod Framework
 
-> The original Java Edition doesn't support modding, but the community makes this possible.
+> The original Java Edition doesn't support modding, but the community makes it possible.
 > Like any other game, the mod loader is responsible for loading the mod files into the game at launch.
 
 In order to use this mod, you need to modify the game, or to be precise, install a copy of the modified game that is ready for use, the mod framework installer will download and install it for you.
@@ -119,11 +120,10 @@ This mod supports for both Forge and Fabric.
 > There is a third even younger mod framework, the Quilt. Quilt is currently compatible with Fabric mods, for now.
 > It is still under development, so this tutorial will not give corresponding installation guide.
 
-I really don't know how to briefly describe them.
-As time goes by, the difference between the two becomes smaller and smaller.
+I really don't know how to briefly describe the two, as time goes by, the difference between the two becomes smaller and smaller.
 
 Forge is an old school framework, existed almost as long as Minecraft.
-Years of development have made it huge and stable, for example, its support for new game versions will be slower than Fabric.
+Years of development have made it huge and stable, for example, its support for new game versions will be slower than Fabric, but making mod for Forge is easier.
 
 Fabric is a modern framework with a lightweight design, fast support for new game versions.
 It may require more frequent mod file upgrades (downloads and replaces) for users.
@@ -132,28 +132,28 @@ Originally there are many famous heavy mods only on Forge, they can modify Minec
 But as time passing by, many heavy mods have provided Fabric version.
 And, there are many new good mods only provide Fabric version (some good people will port them onto Forge).
 
-Which would you choose, Forge or Fabric? Basically you can only choose one, then expect all the mods you want to use support that framework.
+Which one would you choose, Forge or Fabric? Basically you can only choose one, and expect all the mods you want to use support that framework.
 I recommend Fabric because I have observed that most of the users of this mod use Fabric.
 However, if you want to play on a specific multiplayer server, ask the administrator in advance what framework they need the client (i.e. your local game) to install.
-By the way the vanilla servers do not require the client to install a specified framework.
+By the way, the vanilla servers do not require the client to install a specified framework.
 
-In fact, you can keep two frameworks at the same time with the official launcher.
-But for bad historical design reason, you need to replace the contents of the `mods` folder with the corresponding mod files before everytime framework switching (i.e. running a game based on a different framework), which is a pain.
-Also, this does not mean that you can load mod files for one framework on another framework, as we have already mentioned earlier, they are not compatible with each other.
+In fact, you can keep two frameworks at the same time within the official launcher.
+But for bad historical design reason, you need to replace the contents of the `mods` folder with the corresponding mod files everytime before switching (i.e. running a game based on a different framework), which is a pain.
+Also, this does not mean that you can load mod files for one framework on another framework, as we have mentioned earlier, they are not compatible with each other.
 
 ### Install the Fabric
 
 [Here is the download page for the Fabric loader](https://fabricmc.net/use/installer/).
-Fabric provides an executable easy installer for Windows users, click the `Download for Windows` button to download it.
+Fabric provides an executable installer for Windows, click the `Download for Windows` button to download it.
 The executable file is named as `fabric-installer-<installer-version-number>.exe`, for example, `fabric-installer-0.11.2.exe`.
 
 > In addition to the official launcher, there are a number of ways to install Fabric on other launchers available at the bottom of this download page.
-> macOS and Linux users need to first install Java separately then download and run the `universal jar`, which is more trouble than Windows.
+> macOS and Linux users need to first install Java separately then download and run the `universal jar`, which is more troublesome than Windows.
 
 Start the installer, a window pops up for you to choose the installation configurations:
 
-1. The `Client` tab is selected by default, yeah we want to install the client, no need to change it.
-2. The first combo box is for selecting the game version you want to install, please refer to the current version of the game supported by this mod on [releases page](https://github.com/khanshoaib3/minecraft-access/releases).
+1. The `Client` tab is selected by default, yeah we want to install the client, don't change it.
+2. The first combo box is for selecting the game version you want to install, please refer to the current game version that supported by this mod on [releases page](https://github.com/khanshoaib3/minecraft-access/releases).
 3. Next is a checkbox for showing game snapshot versions, just ignore it, it's for mod developers.
 4. The second combo box is for selecting the Fabric loader version, the latest version is selected by default and no need to change.
 5. Then there is an input field for specifying the installation location, normally the installer will automatically recognize the official loader's folder,
@@ -161,12 +161,12 @@ Start the installer, a window pops up for you to choose the installation configu
    Copy this path to somewhere like the Notepad for further usage when installing mod files.
 6. And then a checkbox for `Create profile`, checked by default, we want it to create a profile in the official launcher, no need to change.
 7. Finally, click `Install` button to start the installation.
-   It will download some files from the network, if the network is fast, the installation takes less than a minute.
+   It will download some files from the Internet, if the network is fast, the installation takes less than a minute.
    A pop-up will show up to remind you that the installation is successful.
 
 ### Install the Forge
 
-Forge requires you to select the right version of the game at the time of download the installer, please refer to the current version of the game supported by this mod on [releases page](https://github.com/khanshoaib3/minecraft-access/releases).
+Forge requires you to select the right version of the game at the time of download the installer, please refer to the current game version that supported by this mod on [releases page](https://github.com/khanshoaib3/minecraft-access/releases).
 [Here is the download page for the Forge](https://files.minecraftforge.net/net/minecraftforge/forge/).
 Select the `Installer` button under the `Download Recommended` sector.
 Then the website will redirect you to a Minecraft server provider's advertising page, in which you'll find a `SKIP` button, click it to trigger the real downloading process.
@@ -194,7 +194,7 @@ Now you can run the forge jar file like normal executable file, a window pops up
    for example `C:\Users\username\AppData\Roaming\.minecraft`, that's where we want it to install so no need to change again.
    Copy this path to somewhere like the Notepad for further usage when installing mod files.
 3. Now click the `OK` button, done.
-   It will download some files from the network, if the network is fast, the installation takes about two minutes.
+   It will download some files from the Internet, if the network is fast, the installation takes about two minutes.
    A pop-up will show up to remind you that the installation is successful.
 
 ## Install Mods
