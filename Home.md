@@ -166,6 +166,8 @@ Start the installer, a window pops up for you to choose the installation configu
 
 ### Install the Forge
 
+#### Download the Forge
+
 Forge requires you to select the right version of the game at the time of download the installer, please refer to the current game version that supported by this mod on [releases page](https://github.com/khanshoaib3/minecraft-access/releases).
 [Here is the download page for the Forge](https://files.minecraftforge.net/net/minecraftforge/forge/).
 Select the `Installer` button under the `Download Recommended` sector.
@@ -178,7 +180,7 @@ You can't run it yet until you install the Java on your computer.
 > Java is a programming language, the Minecraft Java Edition and mod frameworks are written in this language.
 > To be more precise, installing Java here means installing the JRE, the Java Runtime Environment which allows you to run Java written things, the jar file we just downloaded for example.
 > It's like installing a driver on your computer in order to use a hardware.
-> But actually we'll install the JDK, Java Development Kit, which contains JRE, because Oracle, the former owner of Java, no longer offers a separate JRE installer.
+> But actually we'll install the JDK, the Java Development Kit, which contains JRE, because Oracle, the former owner of Java, no longer offers a separate JRE installer.
 
 [Here is the download page for Java](https://www.oracle.com/java/technologies/downloads/), the version doesn't matter, they can all run.
 Also, if you think the download page is complicated, [here is the direct link to download the JDK17 installer for the x64 architecture PC](https://download.oracle.com/java/17/latest/jdk-17_windows-x64_bin.exe).
@@ -193,41 +195,41 @@ Now you can run the forge jar file like normal executable file, a window pops up
 2. Then there is an input field for specifying the installation location, normally the installer will automatically recognize the official loader's folder,
    for example `C:\Users\username\AppData\Roaming\.minecraft`, that's where we want it to install so no need to change again.
    Copy this path to somewhere like the Notepad for further usage when installing mod files.
-3. Now click the `OK` button, done.
-   It will download some files from the Internet, if the network is fast, the installation takes about two minutes.
+3. Now click the `OK` button to start the installation.
+   It will download some files from the Internet, if the network is fast, the installation takes about three or two minutes.
    A pop-up will show up to remind you that the installation is successful.
 
 ## Install Mods
 
-In fact there is no installation step, actually we just download and place the mod files in a special folder, let the mod frameworks know what mods we'd like to load.
+In fact there is no installation step, actually we just download and place the mod files into a special folder, let the mod frameworks know what mods we'd like to load.
 
-The mod framework itself does not have the ability to manage mod files, you need to manage them manually.
+The mod framework itself does not provide the ability to manage mod files, you need to manage them manually.
 Some applications, like [CurseForge for Windows](https://www.curseforge.com/download/app), make it easier to manage mod files, but I haven't used them, so I don't know if they work well.
 You can write Powershell or batch scripts to implement automatic file replacement, but this is a complex topic and will not be expanded here.
 
 Now let's download mod files.
-There are several popular mod download platforms, such as [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods), [Modrinth](https://modrinth.com/mods), Generally mod developers will release their works on multiple platforms at the same time.
+There are several popular mod download platforms, such as [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods), [Modrinth](https://modrinth.com/mods), generally mod developers will release their works on multiple platforms at the same time.
 Mod developers will release mod files that are compatible with different game versions.
 Please always keep this in mind when downloading mods, as incompatible mods will crash the game at startup.
 It is worth mentioning that some mods can support multiple versions with one same mod file, and generally this will be reflected in the mod file name.
 
-For downloading this mod and the dependencies of this mod, I recommend you download them at the [release page](https://github.com/khanshoaib3/minecraft-access/releases), where we've prepared download links of suitable version of mods, under `Links` section of `Version Compatibility` section of each release.
+For downloading this mod and the dependencies of this mod, I recommend you download them at the [release page](https://github.com/khanshoaib3/minecraft-access/releases), where we'll prepare download links of suitable version of mods, under `Links` section of `Version Compatibility` section of each release.
 For Fabric, you'll need three mods: this mod as `minecraft-access`, and two dependencies, `Fabric Api` and `Architectury Api for fabric`.
 For Forge, you'll need two mods: this mod as `minecraft-access`, and `Architectury Api for forge`.
 
-By the way, you may be interested in the mods [provided at the end of this tutorial](#quality-of-life-mods), they are good mods that our visually impaired users have found through practice.
+By the way, you may be interested in the mods [provided at the end of this tutorial](#quality-of-life-mods), they are good mods that our visually impaired users have found and tested through practice.
 
 After all download works, let's put them into right location.
 Do you still have the path of the minecraft folder you just copied?
 If you don't, here it is: `%appdata%\.minecraft`, it's a short version of that path, and you can directly paste it into File Explorer then press enter key to jump into it.
 
-Open that minecraft folder in the File Explorer, under the folder there are sub-folders like `assets`, `bin`, `config`......
-What we concern is the `mods` folder, we'll put downloaded mod files inside it, both Fabric and Forge load mods from this folder.
+Open that minecraft folder in the File Explorer, under this folder there are sub-folders like `assets`, `bin`, `config`......
+What we want to find is the `mods` folder, we'll put downloaded mod files inside it, both Fabric and Forge will load mods from this folder.
 
 ## Additional Installation for Windows
 
 Given the specificity of this mod, we need to install a few extra things to make this mod work.
-For Windows, we need the [tolk](https://github.com/ndarilek/tolk) extension, which enable the mod to invoke multiple screen readers such as [NVDA](https://www.nvaccess.org/download/) and [JAWS](https://www.freedomscientific.com/products/software/jaws/).
+For Windows, we need the [tolk](https://github.com/ndarilek/tolk) extension, which enable the mod to speak through multiple screen readers such as [NVDA](https://www.nvaccess.org/download/) and [JAWS](https://www.freedomscientific.com/products/software/jaws/).
 We need to download the tolk extension files and place it under the minecraft folder.
 We've implemented the automatic set-up process inside the mod, it will set up the tolk for you at the first time you starting the modded game.
 
@@ -240,10 +242,10 @@ We've implemented the automatic set-up process inside the mod, it will set up th
 
 ## Start the Game
 
-Microsoft launcher, or the official launcher is a bit complicated and I think we need some words on how to launch the game.
-The first time you launch it requires you to sign in with your Microsoft account.
+Microsoft launcher, or the official launcher is a bit complicated and I think we need some words to describe it.
+At the first time you start the launcher, it requires you to sign in with your Microsoft account.
 
-The launcher's sidebar contains not only the Java Edition, it includes `Minecraft for Windows`, and even two derivative games of Minecraft - `Minecraft Dungeons` and `Minecraft Legends`.
+The launcher's sidebar contains not only the Java Edition, it also includes `Minecraft for Windows`, and even two derivative games of Minecraft - `Minecraft Dungeons` and `Minecraft Legends`.
 The sidebar also contains an entry for the settings of the launcher itself.
 If you want to change your name in the multiplayer game of the Java Edition, you need to go to the launcher settings screen, `Accounts` tab, select your account, `More Options` button, `Manage Minecraft: Java Edition profile`, then a web page will be opened in your browser which leads you to the profile management page. Good UI design, Microsoft.
 
@@ -251,12 +253,16 @@ The main screen of `Minecraft Java Edition` contains four tabs:
 
 * `Play` - Where you can choose which profile to play and start the game.
 * `Installations` - You can have different game profiles for different game version or game configuration, you can manage them here.
-* `Skins` - You can upload skin files here to change your appearance in multiplayer game.
+* `Skins` - You can upload skin files here to change your appearance in game.
 * `Patch Notes` - Update logs about the game.
 
-Select the profile created by the mod framework installer and start it, for Fabric, the name is `fabric-loader-<game-version>`, for Forge, the name is simply `forge` but the subtitle contains game version. If everything is fine, you can start exploring the game.
+Select the profile created by the mod framework installer and start it, for Fabric, the profile name is `fabric-loader-<game-version>`, for Forge, the name is simply `forge` but the subtitle contains the game version. If everything is fine, you can start exploring the game.
 
-If the game crashes and a bunch of error logs pop up, the biggest probability is that there is an incompatibility between mod files and mod framework version, or between mod files and game version, please read the [Upgrade the Game and Mods](#upgrade-the-game-and-mods) section.
+Please note that you may have to enable the narrator configuration from within minecraft in the first startup.
+When the mod speaks "Initializing minecraft access" but does not speak anything else, then you'll have to use `control + b` to enable the narrator, after you hear the music which means that you have entered the main screen.
+Keep pressing to switch it to `Narrator Narrates All`.
+
+If the game crashes and a bunch of error logs pop up, the biggest probability is that there is an incompatibility between mod files and mod framework, or between mod files and game version, please read the [Upgrade the Game and Mods](#upgrade-the-game-and-mods) section.
 
 ## Upgrade the Game and Mods
 
@@ -268,24 +274,24 @@ Recall what is mentioned above:
 
 Some examples to help you understand:
 
-* Fabric loader with Forge mod files, crush, vice versa.
+* Fabric loader with any Forge mod file in the `mods` folder, crush, vice versa.
 * Fabric loader for game version `1.19.3`, with a Fabric mod file for game `1.20.1` in the `mods` folder, crush.
 * All mod files in the `mods` folder need to be conflict free for the game to start.
 
-According to these conditions, if you just want to upgrade some mods version while keeping the game version unchanged, you just need to replace the corresponding mod files.
+According to these conditions, if you want to upgrade some mods version while keeping the game version unchanged, you just need to replace the corresponding mod files.
 For mods that have dependencies like this mod, you also need to be aware of that whether the version of dependent mods have changed.
 For example, when upgrading this mod, you should be also aware the version changes of `Fabric Api` and `Architectury Api` mods.
 
-If you want to update the game version, you need to check all mod files in the `mods` folder for compatibility with the new game version, and replace or remove incompatible or not yet compatible mods.
+If you want to update the game version, you need to check all mod files in the `mods` folder for compatibility with the new game version, and replace or remove incompatible mods.
 
 Another situation that causes the game to crash or misbehave is conflict between mods, which is difficult to reflect in the error log because it is hard to predict.
 For this type of error, there is a simple, common, cumbersome, no-better-choice method for all modded games: move all mod files into a temporal folder, then add them back one by one, try to start the game every time you move back a file.
 
 ## Some Helpful Links
 
-* [The manual of this mod](https://github.com/khanshoaib3/minecraft-access#features) - Check what features this mod provides.
+* [The manual of this mod](https://github.com/khanshoaib3/minecraft-access) - Check what features this mod provides.
 * [Minecraft Wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki) - Has details and guides on everything about Minecraft.
-* [Minecraft Survival Guide (Season 2)](https://youtube.com/playlist?list=PLgENJ0iY3XBjpNDm056_NSPhIntVMG0P8) - A great series by Pixlriffs, highly recommend for beginners.
+* [Minecraft Survival Guide (Season 3)](https://www.youtube.com/watch?v=VfpHTJsn9I4&list=PLgENJ0iY3XBjmydGuzYTtDwfxuR6lN8KC) - A great series by Pixlriffs, highly recommend for beginners.
 * [Playability Discord server](https://discord.gg/yQjjsDqWQX) - Again, you can join our Discord server if you need help in setting up the mod or any issue related to Minecraft Java.
 * [Twitter](https://twitter.com/shoaib_mk0) - You can follow the developer on Twitter to get notification when a new update drops.
 * [Patreon](https://www.patreon.com/shoaibkhan)
