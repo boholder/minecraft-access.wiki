@@ -13,6 +13,7 @@ If you know where this tutorial could be improved, please let us know in Discord
 [//]: # (## Index)
 
 [//]: # ()
+
 [//]: # (1. [Purchase the Game and Download the Launcher]&#40;#purchase-the-game-and-download-the-launcher&#41;)
 
 [//]: # (    1. [Purchase the Game]&#40;#purchase-the-game&#41;)
@@ -85,17 +86,42 @@ If the installation is successful, you will now have a new application called "M
 I'm not sure if the next steps require starting the launcher once first to get it to initialize something.
 So try starting it. The first time you launch it requires you to sign in with your Microsoft account.
 
-## Choose and Install the Mod Loader
+## Choose and Install the Mod Platform
 
 > The original Java Edition doesn't support modding, but the community makes this possible.
 > Like any other game, the mod loader is responsible for loading the mod files into the game at launch.
 
-In order to use this mod, you need to modify the game, or to be precise, install a copy of the modified game that is ready for use, the mod loader installer will download and install it for you.
+In order to use this mod, you need to modify the game, or to be precise, install a copy of the modified game that is ready for use, the mod platform installer will download and install it for you.
 
-There are currently three mod loaders: the old and mature Forge, the young and flexible Fabric, and the even younger Quilt. The mod loader and mods of Fabric and Forge are not compatible with each other.
-This mod supports both Forge and Fabric, and Quilt is currently compatible with the Fabric version mods.
+There are currently two mod platforms: the old and mature Forge, the young and flexible Fabric.
+The mod platform itself and mods of Fabric and Forge are not compatible with each other.
+This mod supports both Forge and Fabric.
 
-选哪一边。
+> There is a third even younger mod platform, the Quilt. Quilt is currently compatible with the Fabric version mods, for now.
+> It is still under development, so this tutorial will not give corresponding installation guide.
+
+I really don't know how to briefly describe them.
+As time goes by, the difference between the two becomes smaller and smaller.
+
+Forge is an old school platform, existed almost as long as Minecraft.
+Years of development have also made it, for example, its support for new versions will be slower than Fabric, but once launched it is stable.
+
+Fabric is a modern platform with a lightweight design, fast support for new versions.
+It will constantly update even within the same game version, requiring more frequent mod file upgrades (downloads and replaces) for users.
+
+Originally there are many famous heavy mods only on Forge, they can modify Minecraft into almost another game, developing such mods in Fabric will be more difficult.
+But as time passing by, many heavy mods have provided Fabric version.
+And, there are many new good mods only provide Fabric version (some good people will port them onto Forge).
+
+Which would you choose, Forge or Fabric? Basically you can only choose one, then expect all the mods you want to use support that framework.
+I recommend Fabric because I have observed that most of the users of this mod use Fabric.
+However, if you want to play on a specific multiplayer server, ask the administrator in advance what platform they need the client to install.
+By the way the vanilla servers do not require the client to install a specified platform.
+
+In fact, you can keep two platforms at the same time with the official launcher.
+But for bad historical design reasons, you need to replace the contents of the "mods" folder with the corresponding mod files before every platform switch (i.e. running a game based on a different platform), which is a pain.
+
+> You can write Powershell or batch scripts to implement automatic file replacement, but this is a complex topic and will not be expanded here.
 
 ### Install the Fabric Loader
 
@@ -119,5 +145,9 @@ Microsoft's launcher is a bit complicated and I feel the need to describe how to
 * [Minecraft Wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki) - Has details and guides on everything about Minecraft.
 * [Minecraft Survival Guide (Season 2)](https://youtube.com/playlist?list=PLgENJ0iY3XBjpNDm056_NSPhIntVMG0P8) - A great series by Pixlriffs, highly recommend for beginners.
 * [Playability Discord server](https://discord.gg/yQjjsDqWQX) - Again, you can join our Discord server if you need help in setting up the mod or any issue related to Minecraft Java.
-* [Twitter](https://twitter.com/shoaib_mk0) - You can follow the creator on Twitter to get notification when a new update drops.
+* [Twitter](https://twitter.com/shoaib_mk0) - You can follow the developer on Twitter to get notification when a new update drops.
 * [Patreon](https://www.patreon.com/shoaibkhan)
+
+### Quality of Life Mods
+
+* Presence Footsteps [Fabric](https://modrinth.com/mod/presence-footsteps),[Forge port](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps-forge) - Footstep sound enhancement mod, highly recommend.
